@@ -32,6 +32,8 @@ I also wrote queries and a stored procedure for practical business scenarios, in
 
 The database follows this structure:
 
+![Online Shopping Database Diagram](database-diagram.png)
+
 ```text
 Customers 1 ---> * Orders
 Orders    1 ---> * Order_items
@@ -47,6 +49,7 @@ Orders    1 ---> * Payments
 ## Files
 
 - `task2.sql` - Database creation, table relationships, business queries, and the discount stored procedure.
+- `database-diagram.png` - Visual diagram of the database relationships.
 
 ## Technologies
 
